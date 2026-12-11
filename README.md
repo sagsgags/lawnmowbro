@@ -1,1 +1,2 @@
 # lawnmowbro
+Noah Pierce, Liam Conlan, and Arthur Phipps are the three founders of this website and the Lawn-Mow-Bros Business based in and around Johns Creek, Alpharetta, and Roswell. We will put our back into making sure your lawn is trimmed to perfection! Take a peek at our website, and if you have any questions, text +1 470-807-3495.
